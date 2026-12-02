@@ -1,0 +1,5 @@
+{
+  "pages": {
+    "index": "pages/recorder/recorder.vue"
+  }
+}
